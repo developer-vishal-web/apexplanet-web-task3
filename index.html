@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Smart Interactive Web App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="logo">🌟 Smart Web App</div>
+    <ul>
+      <li><a href="#carousel">Carousel</a></li>
+      <li><a href="#quiz">Quiz</a></li>
+      <li><a href="#quotes">Quotes</a></li>
+    </ul>
+  </nav>
+
+  <header>
+    <h1>Hello, Explorer!</h1>
+    <p>Enjoy the interactive carousel, try a fun quiz, and read a random quote for daily inspiration.</p>
+  </header>
+
+  <main class="container">
+    <!-- Image Carousel -->
+    <section id="carousel" class="card fade-in">
+      <h2>Picture Carousel</h2>
+      <div class="carousel">
+        <button class="prev-btn" title="Previous">&#129044;</button>
+        <div class="carousel-images">
+          <img id="slide" src="https://images.unsplash.com/photo-1465101162946-4377e57745c3?auto=format&fit=crop&w=800&q=80" alt="carousel-image">
+        </div>
+        <button class="next-btn" title="Next">&#129046;</button>
+      </div>
+    </section>
+
+    <!-- Quiz Section -->
+    <section id="quiz" class="card fade-in">
+      <h2>Try The Coding Quiz!</h2>
+      <div id="quiz-container">
+        <div id="questions"></div>
+        <div id="options"></div>
+        <button id="next-btn">Next Question</button>
+        <div id="score">Score: 0</div>
+      </div>
+    </section>
+
+    <!-- Quote Section -->
+    <section id="jokes" class="card fade-in">
+  <h2>Random Joke</h2>
+  <div id="joke-display">
+    <p id="joke-text">Loading joke...</p>
+  </div>
+  <button id="new-joke-btn">Get Another Joke</button>
+</section>
+
+
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Created by Vishal Chaurasia |ApexPlanet Internship Task 🎉</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
